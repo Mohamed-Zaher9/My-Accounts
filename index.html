@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mohammed Links</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="Account.css" />
+    <script src="Account.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <!-- Avatar -->
+      <div class="avatar-container">
+        <img
+          class="avatar"
+          src="img/AIRetouch_20250709_012223795.jpg"
+          alt="avatar"
+        />
+        <div class="avatar-name">Mohamed Zaher</div>
+      </div>
+
+      <!-- Search -->
+      <div class="search-box">
+        <i class="fa-solid fa-search"></i>
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search your websites..."
+        />
+      </div>
+
+      <div
+        id="linksList"
+        style="width: 100%; display: flex; flex-direction: column; gap: 14px"
+      >
+        <!-- مثال لإضافة لينكاتك (غير الـ href براحتك) -->
+        <div class="link-card">
+          <a
+            href="https://www.facebook.com/Eng.Mohamed.Adel.Zaher"
+            target="_blank"
+            class="link-info"
+          >
+            <i class="fa-brands fa-facebook fa-2x"></i>
+            <span class="link-name">Facebook</span>
+          </a>
+          <div class="actions">
+            <img class="qr-img" id="qr1" />
+            <button
+              class="btn copy"
+              onclick="copyLink('https://www.facebook.com/Eng.Mohamed.Adel.Zaher')"
+            >
+              <i class="fa-solid fa-copy"></i>
+            </button>
+            <button class="btn qr" onclick="showQR('qr1')">QR</button>
+          </div>
+        </div>
+
+        <div class="link-card">
+          <a
+            href="https://www.instagram.com/abu.__.zaher/"
+            target="_blank"
+            class="link-info"
+          >
+            <i class="fa-brands fa-instagram fa-2x"></i>
+            <span class="link-name">Instagram</span>
+          </a>
+          <div class="actions">
+            <img class="qr-img" id="qr2" />
+            <button
+              class="btn copy"
+              onclick="copyLink('https://www.instagram.com/abu.__.zaher/')"
+            >
+              <i class="fa-solid fa-copy"></i>
+            </button>
+            <button class="btn qr" onclick="showQR('qr2')">QR</button>
+          </div>
+        </div>
+
+        <div class="link-card">
+          <a href="https://x.com/Abu__Zaher" target="_blank" class="link-info">
+            <i class="fa-brands fa-x-twitter fa-2x"></i>
+            <span class="link-name">X</span>
+          </a>
+          <div class="actions">
+            <img class="qr-img" id="qr7" />
+            <button
+              class="btn copy"
+              onclick="copyLink('https://x.com/Abu__Zaher')"
+            >
+              <i class="fa-solid fa-copy"></i>
+            </button>
+            <button class="btn qr" onclick="showQR('qr7')">QR</button>
+          </div>
+        </div>
+
+        <div class="link-card">
+          <a href="https://wa.me/01501230251" target="_blank" class="link-info">
+            <i class="fa-brands fa-whatsapp fa-2x"></i>
+            <span class="link-name">WhatsApp</span>
+          </a>
+          <div class="actions">
+            <img
+              class="qr-img"
+              id="qr4"
+              src="https://api.qrserver.com/v1/create-qr-code/?data=https://wa.me/01501230251&size=80x80"
+              alt="QR Code"
+            />
+
+            <button
+              class="btn copy"
+              onclick="copyLink('https://wa.me/01501230251')"
+            >
+              <i class="fa-solid fa-copy"></i>
+            </button>
+            <button class="btn qr" onclick="showQR('qr4')">QR</button>
+          </div>
+        </div>
+
+        <div class="link-card">
+          <a
+            href="https://github.com/Mohamed-Zaher9"
+            target="_blank"
+            class="link-info"
+          >
+            <i class="fa-brands fa-github fa-2x"></i>
+            <span class="link-name">GitHub</span>
+          </a>
+          <div class="actions">
+            <img class="qr-img" id="qr3" />
+            <button
+              class="btn copy"
+              onclick="copyLink('https://github.com/Mohamed-Zaher9')"
+            >
+              <i class="fa-solid fa-copy"></i>
+            </button>
+            <button class="btn qr" onclick="showQR('qr3')">QR</button>
+          </div>
+        </div>
+
+        <div class="link-card">
+          <a
+            href="https://www.linkedin.com/in/mohamed-zaher-913050262"
+            target="_blank"
+            class="link-info"
+          >
+            <i class="fa-brands fa-linkedin fa-2x"></i>
+            <span class="link-name">LinkedIn</span>
+          </a>
+          <div class="actions">
+            <img class="qr-img" id="qr5" />
+            <button
+              class="btn copy"
+              onclick="copyLink('https://www.linkedin.com/in/mohamed-zaher-913050262')"
+            >
+              <i class="fa-solid fa-copy"></i>
+            </button>
+            <button class="btn qr" onclick="showQR('qr5')">QR</button>
+          </div>
+        </div>
+
+        <div class="link-card">
+          <a
+            href="https://discord.com/channels/1443325748168491170/1443325749867188375"
+            target="_blank"
+            class="link-info"
+          >
+            <i class="fa-brands fa-discord fa-2x"></i>
+            <span class="link-name">Discord</span>
+          </a>
+          <div class="actions">
+            <img class="qr-img" id="qr6" />
+            <button
+              class="btn copy"
+              onclick="copyLink('https://discord.com/channels/1443325748168491170/1443325749867188375')"
+            >
+              <i class="fa-solid fa-copy"></i>
+            </button>
+            <button class="btn qr" onclick="showQR('qr6')">QR</button>
+          </div>
+        </div>
+
+        <div class="footer">💻𝓔𝓷𝓰.𝓜𝓸𝓱𝓪𝓶𝓮𝓭 𝓩𝓪𝓱𝓮𝓻💻</div>
+      </div>
+    </div>
+  </body>
+</html>
